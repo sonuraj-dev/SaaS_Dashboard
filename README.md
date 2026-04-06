@@ -9,9 +9,7 @@ Explore the modern SaaS dashboard design with built-in KPI tracking, reports, an
 
 
 
-[<img width="269" height="37" alt="Create and Deploy with Meku" src="https://github.com/user-attachments/assets/9c745abf-656e-4328-a509-d5e2eb393e5f" />](https://meku.dev/)
 
----
 
 ## Features
 
