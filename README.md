@@ -4,9 +4,6 @@ SaaSBoard is a free, open-source, and premium-quality **SaaS dashboard template*
 
 If you're looking for a high-quality, visually appealing, and feature-rich **SaaS dashboard template** to start your next project, SaaSBoard is the perfect choice and starting point for you!
 
-## Live Preview
-
-<img width="1470" height="829" alt="SaaS Dashboard Template Preview – KPI Metrics" src="https://github.com/user-attachments/assets/cbc1be66-e747-4c94-80b5-a5067fcde790" />
 
 Explore the modern SaaS dashboard design with built-in KPI tracking, reports, and subscription management.  
 
